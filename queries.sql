@@ -1,5 +1,5 @@
 -- B8A3 · EventHive — Database Design & SQL Queries · queries.sql
--- Database: PostgreSQL
+-- Database: eventhive_b8a3
 -- Tables used: Users, Events, Bookings
 
 -- Query-1
